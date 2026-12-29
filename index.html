@@ -56,14 +56,15 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 @media(max-width:760px){.statement .wrap{grid-template-columns:minmax(0,1fr)}}
 
 .work{border-top:1px solid var(--line)}
-.wlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.wlist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
 .witem{text-decoration:none;display:block}
 .witem img{aspect-ratio:4/5;width:100%;height:auto;object-fit:cover;transition:opacity .3s}
 .witem:hover img{opacity:.88}
 .wmeta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px;padding-block:14px;border-bottom:1px solid var(--line);font-size:15px}
 .wmeta b{font-weight:500}
 .wmeta>span{color:var(--soft)}
-@media(max-width:760px){.wlist{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1100px){.wlist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wlist{grid-template-columns:minmax(0,1fr)}}
 
 .story{border-top:1px solid var(--line)}
 .place{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px;margin-bottom:clamp(32px,5vw,64px)}
@@ -81,6 +82,7 @@ html[lang=fa] .by{font-family:Vazirmatn,sans-serif;font-style:normal;font-size:1
 .pair img{width:100%;height:auto}
 .even img{aspect-ratio:4/5;object-fit:cover}
 .pair+.pair,.pair+.build{margin-top:clamp(12px,2vw,24px)}
+.build2 img{filter:grayscale(1)}
 .build{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,24px)}
 .build img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;filter:grayscale(1)}
 
@@ -169,6 +171,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div class="wmeta"><b>Ara House</b><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><span><span class="en">Residential</span><span class="fa">مسکونی</span></span><span><span class="en">In progress</span><span class="fa">در حال ساخت</span></span></div></a>
       <a class="witem" href="#z24"><img src="img/z24-street.jpg" alt="ZAAD 24, stacked brick volumes" width="1280" height="1600" loading="lazy">
         <div class="wmeta"><b>ZAAD 24</b><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><span><span class="en">Residential</span><span class="fa">مسکونی</span></span><span><span class="en">In progress</span><span class="fa">در حال ساخت</span></span></div></a>
+      <a class="witem" href="#elahieh"><img src="img/elahieh-facade.jpg" alt="Elahieh 21, white stone tower seen from its base" width="1200" height="1412" loading="lazy">
+        <div class="wmeta"><b><span class="en">Elahieh 21</span><span class="fa">الهیه ۲۱</span></b><span><span class="en">Elahieh, Tehran</span><span class="fa">الهیه، تهران</span></span></div></a>
       <a class="witem" href="#apadana"><img src="img/apadana-facade.jpg" alt="Apadana, corner view of the finished building" width="1206" height="1322" loading="lazy">
         <div class="wmeta"><b>Apadana</b><span><span class="en">Completed</span><span class="fa">ساخته‌شده</span></span></div></a>
     </div>
@@ -214,6 +218,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
   <div class="film bleed">
     <video controls muted playsinline preload="metadata" poster="img/z24-film-poster.jpg"><source src="img/z24-film.mp4" type="video/mp4"></video>
+  </div>
+</section>
+
+<section class="story sec pad" id="elahieh">
+  <div class="wrap place">
+    <div>
+      <h2><span class="en">Elahieh 21</span><span class="fa">الهیه ۲۱</span></h2>
+    </div>
+    <div class="facts"><span><span class="en">Elahieh, Tehran</span><span class="fa">الهیه، تهران</span></span></div>
+  </div>
+  <div class="wrap pair even">
+    <figure><img src="img/elahieh-tower.jpg" alt="Elahieh 21, the full tower against clouds" width="1200" height="1499" loading="lazy"></figure>
+    <figure><img src="img/elahieh-facade.jpg" alt="Stone base and white facade of Elahieh 21" width="1200" height="1412" loading="lazy"></figure>
+  </div>
+  <div class="wrap pair even build2">
+    <figure><img src="img/elahieh-build-crane.jpg" alt="Elahieh 21 under construction, with crane" width="861" height="1075" loading="lazy"></figure>
+    <figure><img src="img/elahieh-build-balconies.jpg" alt="Elahieh 21 under construction, balconies" width="1200" height="1499" loading="lazy"></figure>
   </div>
 </section>
 
