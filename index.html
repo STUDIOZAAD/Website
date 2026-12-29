@@ -9,10 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@300;400;500&family=Vazirmatn:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#1f1e1b);--ink:light-dark(#2b2a26,#efeee9);--soft:light-dark(#76746c,#a9a79f);
---gray:light-dark(#f2f2f0,#2a2925);--line:light-dark(#d9d8d2,#45443e);--sage:#ACBAB8;--char:#575650;--night:#2b2a26}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;
+--bg:#191917;--ink:#efeee9;--soft:#a9a79f;--gray:#201f1c;--line:#3d3c37;--sage:#ACBAB8;--night:#191917}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -23,7 +21,7 @@ a{color:inherit}
 img,video{max-width:100%;display:block}
 figure{margin:0}
 .first{text-wrap:balance}
-h1,h2,h3{text-wrap:balance;font-weight:400;line-height:1.1;margin:0}
+h1,h2,h3{text-wrap:balance;font-weight:300;line-height:1.1;margin:0}
 .serif{font-family:"Bodoni Moda","Didot",Georgia,serif;font-weight:400}
 .pad{padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
@@ -33,13 +31,14 @@ h1,h2,h3{text-wrap:balance;font-weight:400;line-height:1.1;margin:0}
 header{position:fixed;inset:0 0 auto;z-index:9;color:#fff;transition:background .3s,color .3s}
 header.solid{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
 header .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap}
-.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:"Bodoni Moda",Georgia,serif;font-size:26px;letter-spacing:.04em;direction:ltr}
-.logo span{border-block:1px solid currentColor;padding:2px 8px}
-.logo i{display:block;width:1px;height:32px;background:currentColor}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:"Bodoni Moda",Georgia,serif;font-size:22px;letter-spacing:.04em;direction:ltr}
+.logo span{border-block:1px solid currentColor;padding:2px 7px}
+.logo i{display:block;width:1px;height:27px;background:currentColor}
 nav{display:flex;gap:clamp(14px,2.6vw,36px);align-items:center;flex-wrap:wrap}
 nav a{text-decoration:none;font-size:15px;padding-block:12px}
 nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
-#lang{font:inherit;font-size:15px;background:none;color:inherit;border:1px solid currentColor;padding:6px 14px;min-height:44px;cursor:pointer}
+#lang{font:inherit;font-size:15px;background:none;color:inherit;border:0;padding:12px 0;min-height:44px;cursor:pointer}
+#lang:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
 :focus-visible{outline:2px solid var(--sage);outline-offset:3px}
 
 .hero{position:relative;height:100svh;min-height:520px;color:#fff;background:#5a5046}
@@ -47,7 +46,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,20,18,.55),rgba(20,20,18,0) 45%,rgba(20,20,18,.25))}
 .hero .cap{position:absolute;inset:auto 0 0;z-index:1;padding-bottom:clamp(28px,5vw,56px)}
 .hero .cap .wrap{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
-.hero h1{font-size:clamp(32px,5vw,64px);line-height:1.3}
+.hero h1{font-size:clamp(26px,4vw,51px);line-height:1.35}
 .hero .cap p{margin:0;font-size:15px}
 
 
@@ -113,13 +112,13 @@ html[dir=rtl] .arrows span{display:inline-block;transform:scaleX(-1)}
 .contact .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
 .contact::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,20,18,.86),rgba(20,20,18,.55) 32%,rgba(20,20,18,.05) 70%)}
 .contact .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
-.contact h2{font-size:clamp(30px,4vw,52px);line-height:1.3;max-width:12em}
+.contact h2{font-size:clamp(27px,3.6vw,46px);line-height:1.35;max-width:14em}
 .mail{font-family:"Bodoni Moda",Georgia,serif;font-size:clamp(24px,3.2vw,40px);text-decoration:none;border-bottom:1px solid #8a8981;direction:ltr;display:inline-block;padding-bottom:6px}
 .links{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:28px}
 .links a{text-decoration:none;display:flex;flex-direction:column;padding-block:6px;font-size:15px;direction:ltr}
 .links .h{color:#dcdbd4;font-size:14px}
 .links a:hover{text-decoration:underline;text-underline-offset:5px}
-footer{background:var(--night);color:#a9a79f;border-top:1px solid #45443e;padding-block:28px;font-size:14px}
+footer{background:var(--night);color:#a9a79f;border-top:1px solid var(--line);padding-block:28px;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -142,7 +141,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="hero">
   <img src="img/ara-roof-sunset.jpg" alt="Rooftop pool of Ara House under a slatted pergola at sunset" width="1800" height="1368">
   <div class="cap pad"><div class="wrap">
-    <h1><span class="en">From Earth to Dwelling.<br>In dialogue with the city.</span><span class="fa">از خاک تا سکونت؛<br>در گفت‌وگو با شهر.</span></h1>
+    <h1><span class="en">From earth to dwelling.<br>In dialogue with the city.</span><span class="fa">از خاک تا سکونت؛<br>در گفت‌وگو با شهر.</span></h1>
     <p><span class="en">Ara House, Velenjak</span><span class="fa">آرا هاوس، ولنجک</span></p>
   </div></div>
 </section>
@@ -250,16 +249,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <p class="since"><span class="en">Since 2013</span><span class="fa">از ۱۳۹۲</span></p>
     </div>
     <div class="body">
-      <p class="first"><span class="en">ZAAD is a studio for architecture, design and development.</span><span class="fa">زاد، استودیوی معماری، طراحی و توسعه است.</span></p>
-      <p><span class="en">From understanding the land to the last detail of the build, we see architecture, engineering, interior design and furniture making as one continuous line of thought.</span><span class="fa">از شناخت زمین تا آخرین جزئیات ساخت، معماری، مهندسی، طراحی داخلی و ساخت مبلمان را در امتداد یک اندیشه واحد می‌بینیم.</span></p>
-      <p><span class="en">We believe in honest materials, precise making and beauty without pretence. For us, simplicity is what remains when thought has been refined.</span><span class="fa">به اصالت ماده، دقت در ساخت و زیبایی بی‌ادعا باور داریم. برای ما، سادگی حاصل پالایش اندیشه است.</span></p>
+      <p class="first"><span class="en">The quiet presence of architecture.</span><span class="fa">حضور آرام معماری.</span></p>
+      <p><span class="en">ZAAD is a studio for architecture, design and development.</span><span class="fa">زاد، استودیوی معماری، طراحی و توسعه است.</span></p>
+      <p><span class="en">From the scale of the city to the intimacy of a detail, we approach architecture, engineering, construction, interiors and furniture as a continuous act of making.</span><span class="fa">از مقیاس شهر تا ظرافت یک جزئیات، معماری، مهندسی، ساخت، طراحی داخلی و مبلمان را اجزای پیوسته یک فرآیند آفرینش می‌دانیم.</span></p>
+      <p><span class="en">We value the integrity of materials, the precision of craft and the quiet presence of architecture.</span><span class="fa">به اصالت ماده، دقت در ساخت و حضور آرام معماری باور داریم.</span></p>
+      <p><span class="en">Simplicity is the result of refinement.</span><span class="fa">سادگی، حاصل پالایش است.</span></p>
     </div>
   </div>
   <div class="wrap roots" id="roots">
     <h2><span class="en">Roots</span><span class="fa">ریشه‌ها</span></h2>
     <div class="body">
-      <p class="first"><span class="en">Rooted in Iran, looking to the world.</span><span class="fa">ریشه در ایران، نگاه به جهان.</span></p>
-      <p><span class="en">For us, the heritage of Iranian architecture is not a pattern for repeating the past, but a ground for thinking about the future.</span><span class="fa">میراث معماری ایران برای ما نه الگویی برای تکرار گذشته، بلکه بستری برای اندیشیدن به آینده است.</span></p>
+      <p class="first"><span class="en">Rooted in Iran.<br>In dialogue with our time.</span><span class="fa">ریشه در ایران؛<br>در گفت‌وگو با زمانه خویش.</span></p>
+      <p><span class="en">We see heritage not as a form to reproduce, but as a way of understanding the relationship between people, place and time.</span><span class="fa">میراث را نه فرمی برای بازآفرینی، بلکه راهی برای شناخت نسبت میان انسان، مکان و زمان می‌دانیم.</span></p>
     </div>
   </div>
 </section>
@@ -267,7 +268,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="contact sec pad" id="contact">
   <img class="bg" src="img/z24-night.jpg" alt="ZAAD 24 from the street at dusk, windows lit" width="1280" height="1600" loading="lazy">
   <div class="wrap">
-    <h2><span class="en">Every work begins with a conversation.</span><span class="fa">هر اثر با یک گفت‌وگو آغاز می‌شود.</span></h2>
+    <h2><span class="en">Before we build, we listen.</span><span class="fa">پیش از آنکه بسازیم، می‌شنویم.</span></h2>
     <div>
       <a class="mail" href="mailto:info@studiozaad.com">info@studiozaad.com</a>
       <div class="links"><a href="https://www.instagram.com/zaad_development_group" rel="noopener">Instagram<span class="h">@zaad_development_group</span></a></div>
