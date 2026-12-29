@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAAD Studio</title>
+<meta name="description" content="ZAAD is a design and development studio. From raw land to the last detail.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@300;400;500&family=Vazirmatn:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#1f1e1b);--ink:light-dark(#2b2a26,#efeee9);--soft:light-dark(#76746c,#a9a79f);
+--gray:light-dark(#f2f2f0,#2a2925);--line:light-dark(#d9d8d2,#45443e);--sage:#ACBAB8;--char:#575650;--night:#2b2a26}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.7 Jost,"Futura",system-ui,sans-serif;overflow-x:clip}
+html[lang=fa] body{font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.95}
+html[lang=en] .fa,html[lang=fa] .en{display:none}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+figure{margin:0}
+h1,h2,h3{font-weight:400;line-height:1.1;margin:0}
+.serif{font-family:"Bodoni Moda","Didot",Georgia,serif;font-weight:400}
+html[lang=fa] .lede{font-family:Vazirmatn,sans-serif;font-style:normal}
+.pad{padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.sec{padding-block:clamp(72px,11vw,160px)}
+.label{font-size:14px;color:var(--soft);margin:0 0 20px}
+
+header{position:fixed;inset:0 0 auto;z-index:9;color:#fff;transition:background .3s,color .3s}
+header.solid{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
+header .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:"Bodoni Moda",Georgia,serif;font-size:26px;letter-spacing:.04em;direction:ltr}
+.logo span{border-block:1px solid currentColor;padding:2px 8px}
+.logo i{display:block;width:1px;height:32px;background:currentColor}
+nav{display:flex;gap:clamp(14px,2.6vw,36px);align-items:center;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;padding-block:12px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+#lang{font:inherit;font-size:15px;background:none;color:inherit;border:1px solid currentColor;padding:6px 14px;min-height:44px;cursor:pointer}
+:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+
+.hero{position:relative;height:100svh;min-height:520px;color:#fff;background:#3c4a52}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,20,18,.55),rgba(20,20,18,0) 45%,rgba(20,20,18,.25))}
+.hero .cap{position:absolute;inset:auto 0 0;z-index:1;padding-bottom:clamp(28px,5vw,56px)}
+.hero .cap .wrap{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.hero h1{font-size:clamp(34px,5vw,64px);max-width:12em}
+.hero .cap p{margin:0;font-size:15px}
+
+.statement .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(24px,6vw,96px)}
+.statement p.big{font-size:clamp(22px,2.6vw,32px);line-height:1.5;margin:0;max-width:26em}
+.zaad{font-size:15px;color:var(--soft)}
+.zaad .serif{display:block;font-family:Vazirmatn,sans-serif;font-size:44px;color:var(--ink);line-height:1;margin-bottom:12px}
+@media(max-width:760px){.statement .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.work{border-top:1px solid var(--line)}
+.wlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.witem{text-decoration:none;display:block}
+.witem img{aspect-ratio:4/5;width:100%;object-fit:cover;transition:opacity .3s}
+.witem:hover img{opacity:.88}
+.wmeta{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:12px;padding-block:14px;border-bottom:1px solid var(--line);font-size:15px}
+.wmeta b{font-weight:500}
+.wmeta>span{color:var(--soft)}
+@media(max-width:760px){.wlist{grid-template-columns:minmax(0,1fr)}.wmeta{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+
+.story{border-top:1px solid var(--line)}
+.place{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,6vw,96px);align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+.place h2{font-size:clamp(40px,6vw,80px)}
+.by{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:19px;color:var(--soft);margin-top:10px}
+html[lang=fa] .by{font-family:Vazirmatn,sans-serif;font-style:normal;font-size:16px}
+.plate{display:inline-flex;align-items:baseline;gap:8px;margin-top:14px;border:1px solid var(--line);padding:4px 14px;font-size:15px;color:var(--soft)}
+.plate b{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-size:28px;color:var(--ink);line-height:1}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;color:var(--soft);margin-top:20px}
+.facts b{font-weight:400;color:var(--ink)}
+.lede{font-family:"Bodoni Moda",Georgia,serif;font-size:clamp(21px,2.2vw,28px);line-height:1.5;margin:0}
+.bleed{margin-inline:calc(-1 * max(5vw,16px))}
+.bleed>img{width:100%;height:clamp(320px,64vw,860px);object-fit:cover}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,2vw,24px);align-items:start}
+.pair img,.trio img{width:100%;height:auto}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+figcaption{font-size:14px;color:var(--soft);padding-top:10px}
+.note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,6vw,96px);margin-block:clamp(48px,7vw,104px)}
+.note p{margin:0;max-width:34em}
+@media(max-width:760px){.place,.note{grid-template-columns:minmax(0,1fr)}.trio{grid-template-columns:minmax(0,1fr)}}
+
+.inside{background:var(--gray);padding-block:clamp(48px,7vw,96px);margin-top:clamp(48px,7vw,104px)}
+.ihead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.ihead h3{font-size:clamp(28px,3.4vw,40px)}
+.ihead p{margin:8px 0 0;color:var(--soft);max-width:34em}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border:1px solid var(--ink);background:none;color:var(--ink);font-size:20px;cursor:pointer}
+html[dir=rtl] .arrows span{display:inline-block;transform:scaleX(-1)}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:clamp(28px,4vw,48px) max(5vw,16px) 8px;scroll-padding-inline:max(5vw,16px);scrollbar-width:thin}
+.strip figure{flex:none;scroll-snap-align:start}
+.strip img{height:clamp(260px,48vw,560px);width:auto;max-width:86vw;object-fit:cover}
+
+.film{margin-top:clamp(48px,7vw,104px);background:#000}
+.film video{width:100%;max-width:1100px;margin-inline:auto}
+
+.services{background:var(--gray)}
+.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,6vw,96px);margin-bottom:clamp(36px,5vw,64px)}
+.shead h2{font-size:clamp(34px,4.4vw,52px)}
+.shead p{margin:0;font-size:clamp(19px,2vw,24px);line-height:1.5;max-width:26em}
+.svc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));column-gap:clamp(24px,4vw,56px);border-top:1px solid var(--line)}
+.svc li{padding:24px 0 28px;border-bottom:1px solid var(--line)}
+.svc h3{font-size:21px;font-weight:500}
+.svc p{margin:6px 0 0;color:var(--soft);font-size:16px}
+@media(max-width:760px){.shead{grid-template-columns:minmax(0,1fr)}}
+
+.studio .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,6vw,96px)}
+.studio h2{font-size:clamp(34px,4.4vw,52px)}
+.studio .body p{margin:0 0 1.2em;max-width:36em}
+.quote{margin-top:clamp(36px,5vw,64px);padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.quote .serif{font-size:clamp(36px,5vw,64px);line-height:1.05}
+.quote div+div{margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.studio .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.borders{position:relative;min-height:min(92svh,900px);color:#fff;display:flex;align-items:end;background:#2b2a26}
+.borders img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.borders::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,20,18,.7),rgba(20,20,18,.05) 60%)}
+.borders .in{position:relative;z-index:1;width:100%;padding-block:clamp(40px,6vw,80px)}
+.borders h2{font-size:clamp(36px,6vw,80px)}
+.borders p{max-width:34em;margin:20px 0 0;font-size:18px}
+
+.contact{background:var(--night);color:#efeee9}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
+.contact h2{font-size:clamp(36px,5vw,64px)}
+.mail{font-family:"Bodoni Moda",Georgia,serif;font-size:clamp(24px,3.2vw,40px);text-decoration:none;border-bottom:1px solid #8a8981;direction:ltr;display:inline-block;padding-bottom:6px}
+.contact p{color:#bdbcb4;margin:14px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:28px}
+.links a{text-decoration:none;display:flex;flex-direction:column;padding-block:6px;font-size:15px;direction:ltr}
+.links .h{color:#bdbcb4;font-size:14px}
+.links a:hover{text-decoration:underline;text-underline-offset:5px}
+footer{background:var(--night);color:#a9a79f;border-top:1px solid #45443e;padding-block:28px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header id="hdr" class="pad">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="ZAAD"><i></i><span>ZAAD</span><i></i></a>
+    <nav>
+      <a href="#work"><span class="en">Work</span><span class="fa">پروژه‌ها</span></a>
+      <a href="#services"><span class="en">Services</span><span class="fa">خدمات</span></a>
+      <a href="#studio"><span class="en">Studio</span><span class="fa">استودیو</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="fa">تماس</span></a>
+      <button id="lang" type="button" aria-label="Change language"><span class="en">فارسی</span><span class="fa">English</span></button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img src="img/ara-roof-pool.jpg" alt="Rooftop pool of Ara House under a slatted pergola at dusk" width="1800" height="1368">
+  <div class="cap pad"><div class="wrap">
+    <h1><span class="en">From raw land to the last detail.</span><span class="fa">از زمین خام تا آخرین جزئیات.</span></h1>
+    <p><span class="en">Ara House, Velenjak</span><span class="fa">آرا هاوس، ولنجک</span></p>
+  </div></div>
+</section>
+
+<section class="statement sec pad">
+  <div class="wrap">
+    <div class="zaad"><span class="serif">زاد</span><span class="en">Zaad, Persian for birth: to bring something into being.</span><span class="fa">زاد یعنی زایش؛ به دنیا آوردن چیزی که پیش‌تر نبود.</span></div>
+    <p class="big"><span class="en">ZAAD is a design and development studio. We find the land, design the building, build it, and furnish it from our own workshop. One studio, one hand, from the first line to the last.</span><span class="fa">زاد یک استودیوی طراحی و توسعه است. زمین را پیدا می‌کنیم، طراحی می‌کنیم، می‌سازیم و با کارگاه خودمان تا آخرین قطعه‌ی مبلمان کاملش می‌کنیم. یک استودیو، یک دست، از اولین خط تا آخرین جزء.</span></p>
+  </div>
+</section>
+
+<section class="work sec pad" id="work">
+  <div class="wrap">
+    <p class="label"><span class="en">Selected work</span><span class="fa">پروژه‌های منتخب</span></p>
+    <div class="wlist">
+      <a class="witem" href="#ara"><img src="img/ara-facade.jpg" alt="Ara House facade at dusk" width="1440" height="1800" loading="lazy">
+        <div class="wmeta"><b>Ara House</b><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><span><span class="en">Residential</span><span class="fa">مسکونی</span></span><span><span class="en">In progress</span><span class="fa">در حال ساخت</span></span></div></a>
+      <a class="witem" href="#z24"><img src="img/z24-street.jpg" alt="ZAAD 24, stacked brick volumes" width="1280" height="1600" loading="lazy">
+        <div class="wmeta"><b>ZAAD 24</b><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><span><span class="en">Residential</span><span class="fa">مسکونی</span></span><span><span class="en">In progress</span><span class="fa">در حال ساخت</span></span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="story sec pad" id="ara">
+  <div class="wrap place">
+    <div>
+      <h2>Ara House</h2>
+      <div class="by"><span class="en">by Studio ZAAD</span><span class="fa">اثر استودیو زاد</span></div>
+      <div class="facts"><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><b><span class="en">In progress: structure</span><span class="fa">در حال ساخت: اسکلت</span></b></div>
+    </div>
+    <p class="lede"><span class="en">Velenjak, where the city meets the mountain. Old plane trees line the street, and the air turns cool at dusk.</span><span class="fa">ولنجک؛ جایی که شهر به کوه می‌رسد. چنارهای کهن کنار خیابان، و هوایی که غروب‌ها خنک می‌شود.</span></p>
+  </div>
+  <div class="bleed"><img src="img/ara-entrance.jpg" alt="Garden steps to the glass entrance of Ara House" width="1548" height="1800" loading="lazy"></div>
+  <div class="wrap note">
+    <p class="label"><span class="en">The house</span><span class="fa">خانه</span></p>
+    <p><span class="en">Perforated screens soften the light and give each home its privacy. Behind them, glass opens every floor to the trees. At the top, a garden, a pool and a fire under a pergola of light, where the city falls quiet.</span><span class="fa">پنل‌های مشبک، نور را نرم می‌کنند و به هر خانه حریمی می‌دهند. پشت آن‌ها، شیشه هر طبقه را به درخت‌ها باز می‌کند. و در بالا، باغ، آب و آتش، زیر سایه‌بانی از نور؛ جایی که شهر آرام می‌گیرد.</span></p>
+  </div>
+  <div class="wrap pair">
+    <figure><img src="img/ara-roof-fire.jpg" alt="Rooftop lounge with fire table" width="1800" height="1368" loading="lazy"><figcaption><span class="en">Roof, fire</span><span class="fa">بام، آتش</span></figcaption></figure>
+    <figure><img src="img/ara-roof-lounge.jpg" alt="Rooftop lounge between slatted volumes" width="1800" height="1368" loading="lazy"><figcaption><span class="en">Roof, lounge</span><span class="fa">بام، نشیمن</span></figcaption></figure>
+  </div>
+  <div class="inside bleed">
+    <div class="pad"><div class="wrap ihead">
+      <div><h3><span class="en">Inside</span><span class="fa">درون</span></h3>
+      <p><span class="en">Concrete, oak and light. A lobby that rises two storeys, rooms that open to the trees, and the quiet places in between.</span><span class="fa">بتن، بلوط و نور. لابی‌ای که دو طبقه قد می‌کشد، اتاق‌هایی که به درخت‌ها باز می‌شوند، و فضاهای آرامِ میانشان.</span></p></div>
+      <div class="arrows"><button type="button" id="prev" aria-label="Previous"><span>&larr;</span></button><button type="button" id="next" aria-label="Next"><span>&rarr;</span></button></div>
+    </div></div>
+    <div class="strip" id="strip"></div>
+  </div>
+</section>
+
+<section class="story sec pad" id="z24">
+  <div class="wrap place">
+    <div>
+      <h2>ZAAD 24</h2>
+      <div class="plate" aria-label="Number 1"><span class="en">No.</span><span class="fa">پلاک</span> <b>1</b></div>
+      <div class="facts"><span><span class="en">24th Street, Velenjak, Tehran</span><span class="fa">خیابان ۲۴، ولنجک، تهران</span></span><b><span class="en">In progress: excavation and structure</span><span class="fa">در حال ساخت: خاک‌برداری و اسکلت</span></b></div>
+    </div>
+    <p class="lede"><span class="en">Brick volumes, stacked like blocks set by hand. Each terrace holds its own cypress, so the green climbs with the building.</span><span class="fa">حجم‌هایی از آجر، روی هم چیده‌شده مثل قطعه‌هایی که با دست گذاشته‌اند. هر تراس سروِ خودش را دارد، تا سبزی همراه ساختمان بالا برود.</span></p>
+  </div>
+  <div class="bleed"><img src="img/z24-day.jpg" alt="ZAAD 24 against the Alborz mountains" width="1280" height="1600" loading="lazy"></div>
+  <div class="wrap note">
+    <p class="label"><span class="en">The arrival</span><span class="fa">رسیدن</span></p>
+    <p><span class="en">From the street, a long garden path between cypresses leads to a quiet door. The noise stays behind; only shade and stone remain.</span><span class="fa">از خیابان، مسیری بلند میان سروها تا دری آرام می‌رسد. هیاهو پشت سر می‌ماند؛ فقط سایه می‌ماند و سنگ.</span></p>
+  </div>
+  <div class="wrap trio">
+    <figure><img src="img/z24-path.jpg" alt="Garden path to the ZAAD 24 entrance" width="1280" height="1600" loading="lazy"><figcaption><span class="en">Entrance path</span><span class="fa">مسیر ورودی</span></figcaption></figure>
+    <figure><img src="img/z24-detail.jpg" alt="Brick volumes and planted terraces" width="1280" height="1600" loading="lazy"><figcaption><span class="en">Brick and cypress</span><span class="fa">آجر و سرو</span></figcaption></figure>
+    <figure><img src="img/z24-terraces.jpg" alt="Terraces with cypress trees" width="1280" height="1600" loading="lazy"><figcaption><span class="en">Terraces</span><span class="fa">تراس‌ها</span></figcaption></figure>
+  </div>
+  <div class="film bleed">
+    <video controls muted playsinline preload="metadata" poster="img/z24-film-poster.jpg"><source src="img/z24-film.mp4" type="video/mp4"></video>
+  </div>
+</section>
+
+<section class="services sec pad" id="services">
+  <div class="wrap">
+    <div class="shead">
+      <h2><span class="en">What we do</span><span class="fa">کار ما</span></h2>
+      <p><span class="en">Seven crafts under one roof. You speak to one studio, and the whole building answers.</span><span class="fa">هفت هنر زیر یک سقف. شما با یک استودیو حرف می‌زنید و همه‌ی ساختمان پاسخ می‌دهد.</span></p>
+    </div>
+    <ul class="svc" id="slist"></ul>
+  </div>
+</section>
+
+<section class="studio sec pad" id="studio">
+  <div class="wrap">
+    <h2><span class="en">The studio</span><span class="fa">استودیو</span></h2>
+    <div class="body">
+      <p class="en">We believe a building should be made the way a fine object is made: by people who care about every joint, every edge, every material. That is why we do not pass the work from one company to the next. Land, permits, architecture, structure, construction, interiors and furniture are all done by us, under one name.</p>
+      <p class="en">ZAAD is not the name of one person. It is the work of many hands that share one standard. We would rather you remember the building than remember us.</p>
+      <p class="fa">ما باور داریم ساختمان را باید همان‌طور ساخت که یک شیء ارزشمند ساخته می‌شود: به دست کسانی که به هر اتصال، هر لبه و هر متریال اهمیت می‌دهند. برای همین کار را از شرکتی به شرکت دیگر دست‌به‌دست نمی‌کنیم. زمین، جواز، معماری، سازه، اجرا، طراحی داخلی و مبلمان، همه با خود ماست و زیر یک نام.</p>
+      <p class="fa">زاد اسم یک نفر نیست. کار دست‌های بسیاری است که یک معیار مشترک دارند. ترجیح می‌دهیم ساختمان در یادتان بماند، نه ما.</p>
+      <div class="quote">
+        <div class="serif">Details interest us.</div>
+        <div><span class="en">Our standard, since the first project.</span><span class="fa">جزئیات برای ما مهم‌اند؛ معیار ما از اولین پروژه.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="borders">
+  <img src="img/z24-night.jpg" alt="ZAAD 24 at dusk with lit windows" width="1280" height="1600" loading="lazy">
+  <div class="in pad"><div class="wrap">
+    <h2><span class="en">Born in Tehran.<br>Building across borders.</span><span class="fa">زاده‌ی تهران.<br>سازنده فراتر از مرزها.</span></h2>
+    <p><span class="en">Our roots are in Tehran, where we learned to build. Our work now reaches beyond it, carrying the same care to new cities and new ground.</span><span class="fa">ریشه‌ی ما در تهران است؛ جایی که ساختن را آموختیم. حالا کارمان فراتر از آن می‌رود و همان دقت را به شهرها و زمین‌های تازه می‌برد.</span></p>
+  </div></div>
+</section>
+
+<section class="contact sec pad" id="contact">
+  <div class="wrap">
+    <h2><span class="en">Have land?<br>Have an idea?</span><span class="fa">زمین دارید؟<br>ایده دارید؟</span></h2>
+    <div>
+      <a class="mail" href="mailto:info@studiozaad.com">info@studiozaad.com</a>
+      <p><span class="en">Write to us. Every project begins with a conversation.</span><span class="fa">برای ما بنویسید. هر پروژه با یک گفت‌وگو شروع می‌شود.</span></p>
+      <div class="links"><a href="https://www.instagram.com/zaad_development_group" rel="noopener">Instagram<span class="h">@zaad_development_group</span></a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pad">
+  <div class="wrap">
+    <span>© 2026 ZAAD Studio</span>
+    <span><span class="en">Design · Development · Construction</span><span class="fa">طراحی · توسعه · ساخت</span></span>
+  </div>
+</footer>
+
+<script>
+{
+const services=[
+  {en:["Development & construction","We find the land, partner with its owner, clear the site and build."],fa:["توسعه و ساخت","زمین را پیدا می‌کنیم، با مالک شریک می‌شویم، تخریب می‌کنیم و می‌سازیم."]},
+  {en:["Permits","Every licence and every step with the municipality, handled for you."],fa:["جواز و شهرداری","همه‌ی مراحل پروانه و کارهای اداری، به دست ما."]},
+  {en:["Architecture & structure","Architectural design, structural design and engineering."],fa:["معماری و سازه","طراحی معماری، طراحی سازه و محاسبات."]},
+  {en:["Interior design","For our own buildings, and for clients who want something rare."],fa:["طراحی داخلی","برای ساختمان‌های خودمان و برای مشتریانی که چیزی خاص می‌خواهند."]},
+  {en:["Renovation","Giving existing spaces a second life."],fa:["بازسازی","زندگی دوباره برای فضاهای موجود."]},
+  {en:["Custom furniture","Kitchens, wardrobes and pieces, designed and made in our own workshop."],fa:["مبلمان سفارشی","کابینت، کمد و مبلمان خاص، طراحی و ساخت در کارگاه خودمان."]},
+  {en:["Consulting","Clear advice at any stage, from a plot of land to a finished home."],fa:["مشاوره","مشاوره‌ی روشن در هر مرحله، از قطعه‌زمین تا خانه‌ی تمام‌شده."]}
+];
+const shots=[
+ ["lobby","Lobby","لابی","Double-height lobby with oak mezzanine and concrete walls"],
+ ["lobby-mezzanine","Lobby, mezzanine","لابی، نیم‌طبقه","Oak-clad mezzanine above the lobby"],
+ ["stair","Stair and garden","پله و باغچه","Folded oak stair over an indoor garden"],
+ ["screen-light","Light through the screen","نور از پشت پنل مشبک","Circular perforated screen casting light on the floor"],
+ ["living","Living","نشیمن","Living room with city and mountain views"],
+ ["dining","Dining","ناهارخوری","Long dining table beside the living area"],
+ ["living-lanterns","Living, lanterns","نشیمن، فانوس‌ها","Living room under paper lantern lights"],
+ ["bedroom","Bedroom","اتاق خواب","Bedroom with oak wall and perforated panel"],
+ ["wardrobe","Wardrobe","کمد لباس","Walk-in wardrobe in glass and dark oak"],
+ ["wine-bar","Wine bar","بار","Oak wine bar with lit shelves"],
+ ["lounge","Lounge","لانژ","Warm oak lounge with low sofas"],
+ ["gym","Gym","باشگاه","Gym beside a glass wall and greenery"]];
+const L=(en,fa)=>`<span class="en">${en}</span><span class="fa">${fa}</span>`;
+document.getElementById('slist').innerHTML=services.map(s=>`<li><h3>${L(s.en[0],s.fa[0])}</h3><p>${L(s.en[1],s.fa[1])}</p></li>`).join('');
+const strip=document.getElementById('strip');
+strip.innerHTML=shots.map(([f,en,fa,alt])=>`<figure><img src="img/ara-${f}.jpg" alt="${alt}" loading="lazy"><figcaption>${L(en,fa)}</figcaption></figure>`).join('');
+const root=document.documentElement;
+const go=d=>{const w=strip.querySelector('figure').offsetWidth+16;strip.scrollBy({left:(root.dir==='rtl'?-d:d)*w,behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>go(-1));
+document.getElementById('next').addEventListener('click',()=>go(1));
+strip.tabIndex=0;strip.setAttribute('aria-label','Ara House interiors');
+strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(root.dir==='rtl'?-1:1)}if(e.key==='ArrowLeft'){e.preventDefault();go(root.dir==='rtl'?1:-1)}});
+const hdr=document.getElementById('hdr');
+const onScroll=()=>hdr.classList.toggle('solid',scrollY>window.innerHeight*0.8);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const set=l=>{root.lang=l;root.dir=l==='fa'?'rtl':'ltr';try{localStorage.setItem('zaad-lang',l)}catch(e){}};
+let saved=null;try{saved=localStorage.getItem('zaad-lang')}catch(e){}
+if(saved)set(saved);
+document.getElementById('lang').addEventListener('click',()=>set(root.lang==='fa'?'en':'fa'));
+}
+</script>
+</body>
+</html>
