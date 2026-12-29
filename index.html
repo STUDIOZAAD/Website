@@ -24,7 +24,6 @@ img,video{max-width:100%;display:block}
 figure{margin:0}
 h1,h2,h3{font-weight:400;line-height:1.1;margin:0}
 .serif{font-family:"Bodoni Moda","Didot",Georgia,serif;font-weight:400}
-html[lang=fa] .lede{font-family:Vazirmatn,sans-serif;font-style:normal}
 .pad{padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
 .sec{padding-block:clamp(72px,11vw,160px)}
@@ -59,7 +58,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 .work{border-top:1px solid var(--line)}
 .wlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
 .witem{text-decoration:none;display:block}
-.witem img{aspect-ratio:4/5;width:100%;object-fit:cover;transition:opacity .3s}
+.witem img{aspect-ratio:4/5;width:100%;height:auto;object-fit:cover;transition:opacity .3s}
 .witem:hover img{opacity:.88}
 .wmeta{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:12px;padding-block:14px;border-bottom:1px solid var(--line);font-size:15px}
 .wmeta b{font-weight:500}
@@ -67,29 +66,23 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 @media(max-width:760px){.wlist{grid-template-columns:minmax(0,1fr)}.wmeta{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 
 .story{border-top:1px solid var(--line)}
-.place{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,6vw,96px);align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+.place{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px;margin-bottom:clamp(32px,5vw,64px)}
 .place h2{font-size:clamp(40px,6vw,80px)}
 .by{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:19px;color:var(--soft);margin-top:10px}
 html[lang=fa] .by{font-family:Vazirmatn,sans-serif;font-style:normal;font-size:16px}
 .plate{display:inline-flex;align-items:baseline;gap:8px;margin-top:14px;border:1px solid var(--line);padding:4px 14px;font-size:15px;color:var(--soft)}
 .plate b{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-size:28px;color:var(--ink);line-height:1}
-.facts{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;color:var(--soft);margin-top:20px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;color:var(--soft)}
 .facts b{font-weight:400;color:var(--ink)}
-.lede{font-family:"Bodoni Moda",Georgia,serif;font-size:clamp(21px,2.2vw,28px);line-height:1.5;margin:0}
 .bleed{margin-inline:calc(-1 * max(5vw,16px))}
+.bleed+.pair{margin-top:clamp(12px,2vw,24px)}
 .bleed>img{width:100%;height:clamp(320px,64vw,860px);object-fit:cover}
 .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,2vw,24px);align-items:start}
-.pair img,.trio img{width:100%;height:auto}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
-figcaption{font-size:14px;color:var(--soft);padding-top:10px}
-.note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,6vw,96px);margin-block:clamp(48px,7vw,104px)}
-.note p{margin:0;max-width:34em}
-@media(max-width:760px){.place,.note{grid-template-columns:minmax(0,1fr)}.trio{grid-template-columns:minmax(0,1fr)}}
+.pair img{width:100%;height:auto}
 
 .inside{background:var(--gray);padding-block:clamp(48px,7vw,96px);margin-top:clamp(48px,7vw,104px)}
 .ihead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
 .ihead h3{font-size:clamp(28px,3.4vw,40px)}
-.ihead p{margin:8px 0 0;color:var(--soft);max-width:34em}
 .arrows{display:flex;gap:8px}
 .arrows button{width:48px;height:48px;border:1px solid var(--ink);background:none;color:var(--ink);font-size:20px;cursor:pointer}
 html[dir=rtl] .arrows span{display:inline-block;transform:scaleX(-1)}
@@ -118,12 +111,6 @@ html[dir=rtl] .arrows span{display:inline-block;transform:scaleX(-1)}
 .quote div+div{margin-top:12px;color:var(--soft);font-size:15px}
 @media(max-width:760px){.studio .wrap{grid-template-columns:minmax(0,1fr)}}
 
-.borders{position:relative;min-height:min(92svh,900px);color:#fff;display:flex;align-items:end;background:#2b2a26}
-.borders img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.borders::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,20,18,.7),rgba(20,20,18,.05) 60%)}
-.borders .in{position:relative;z-index:1;width:100%;padding-block:clamp(40px,6vw,80px)}
-.borders h2{font-size:clamp(36px,6vw,80px)}
-.borders p{max-width:34em;margin:20px 0 0;font-size:18px}
 
 .contact{background:var(--night);color:#efeee9}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
@@ -187,23 +174,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div>
       <h2>Ara House</h2>
       <div class="by"><span class="en">by Studio ZAAD</span><span class="fa">اثر استودیو زاد</span></div>
-      <div class="facts"><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><b><span class="en">In progress: structure</span><span class="fa">در حال ساخت: اسکلت</span></b></div>
     </div>
-    <p class="lede"><span class="en">Velenjak, where the city meets the mountain. Old plane trees line the street, and the air turns cool at dusk.</span><span class="fa">ولنجک؛ جایی که شهر به کوه می‌رسد. چنارهای کهن کنار خیابان، و هوایی که غروب‌ها خنک می‌شود.</span></p>
+    <div class="facts"><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><b><span class="en">In progress: structure</span><span class="fa">در حال ساخت: اسکلت</span></b></div>
   </div>
   <div class="bleed"><img src="img/ara-entrance.jpg" alt="Garden steps to the glass entrance of Ara House" width="1548" height="1800" loading="lazy"></div>
-  <div class="wrap note">
-    <p class="label"><span class="en">The house</span><span class="fa">خانه</span></p>
-    <p><span class="en">Perforated screens soften the light and give each home its privacy. Behind them, glass opens every floor to the trees. At the top, a garden, a pool and a fire under a pergola of light, where the city falls quiet.</span><span class="fa">پنل‌های مشبک، نور را نرم می‌کنند و به هر خانه حریمی می‌دهند. پشت آن‌ها، شیشه هر طبقه را به درخت‌ها باز می‌کند. و در بالا، باغ، آب و آتش، زیر سایه‌بانی از نور؛ جایی که شهر آرام می‌گیرد.</span></p>
-  </div>
   <div class="wrap pair">
-    <figure><img src="img/ara-roof-fire.jpg" alt="Rooftop lounge with fire table" width="1800" height="1368" loading="lazy"><figcaption><span class="en">Roof, fire</span><span class="fa">بام، آتش</span></figcaption></figure>
-    <figure><img src="img/ara-roof-lounge.jpg" alt="Rooftop lounge between slatted volumes" width="1800" height="1368" loading="lazy"><figcaption><span class="en">Roof, lounge</span><span class="fa">بام، نشیمن</span></figcaption></figure>
+    <figure><img src="img/ara-roof-fire.jpg" alt="Rooftop lounge with fire table" width="1800" height="1368" loading="lazy"></figure>
+    <figure><img src="img/ara-roof-lounge.jpg" alt="Rooftop lounge between slatted volumes" width="1800" height="1368" loading="lazy"></figure>
   </div>
   <div class="inside bleed">
     <div class="pad"><div class="wrap ihead">
-      <div><h3><span class="en">Inside</span><span class="fa">درون</span></h3>
-      <p><span class="en">Concrete, oak and light. A lobby that rises two storeys, rooms that open to the trees, and the quiet places in between.</span><span class="fa">بتن، بلوط و نور. لابی‌ای که دو طبقه قد می‌کشد، اتاق‌هایی که به درخت‌ها باز می‌شوند، و فضاهای آرامِ میانشان.</span></p></div>
+      <div><h3><span class="en">Inside</span><span class="fa">درون</span></h3></div>
       <div class="arrows"><button type="button" id="prev" aria-label="Previous"><span>&larr;</span></button><button type="button" id="next" aria-label="Next"><span>&rarr;</span></button></div>
     </div></div>
     <div class="strip" id="strip"></div>
@@ -215,19 +196,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div>
       <h2>ZAAD 24</h2>
       <div class="plate" aria-label="Number 1"><span class="en">No.</span><span class="fa">پلاک</span> <b>1</b></div>
-      <div class="facts"><span><span class="en">24th Street, Velenjak, Tehran</span><span class="fa">خیابان ۲۴، ولنجک، تهران</span></span><b><span class="en">In progress: excavation and structure</span><span class="fa">در حال ساخت: خاک‌برداری و اسکلت</span></b></div>
     </div>
-    <p class="lede"><span class="en">Brick volumes, stacked like blocks set by hand. Each terrace holds its own cypress, so the green climbs with the building.</span><span class="fa">حجم‌هایی از آجر، روی هم چیده‌شده مثل قطعه‌هایی که با دست گذاشته‌اند. هر تراس سروِ خودش را دارد، تا سبزی همراه ساختمان بالا برود.</span></p>
+    <div class="facts"><span><span class="en">24th Street, Velenjak, Tehran</span><span class="fa">خیابان ۲۴، ولنجک، تهران</span></span><b><span class="en">In progress: excavation and structure</span><span class="fa">در حال ساخت: خاک‌برداری و اسکلت</span></b></div>
   </div>
   <div class="bleed"><img src="img/z24-day.jpg" alt="ZAAD 24 against the Alborz mountains" width="1280" height="1600" loading="lazy"></div>
-  <div class="wrap note">
-    <p class="label"><span class="en">The arrival</span><span class="fa">رسیدن</span></p>
-    <p><span class="en">From the street, a long garden path between cypresses leads to a quiet door. The noise stays behind; only shade and stone remain.</span><span class="fa">از خیابان، مسیری بلند میان سروها تا دری آرام می‌رسد. هیاهو پشت سر می‌ماند؛ فقط سایه می‌ماند و سنگ.</span></p>
-  </div>
-  <div class="wrap trio">
-    <figure><img src="img/z24-path.jpg" alt="Garden path to the ZAAD 24 entrance" width="1280" height="1600" loading="lazy"><figcaption><span class="en">Entrance path</span><span class="fa">مسیر ورودی</span></figcaption></figure>
-    <figure><img src="img/z24-detail.jpg" alt="Brick volumes and planted terraces" width="1280" height="1600" loading="lazy"><figcaption><span class="en">Brick and cypress</span><span class="fa">آجر و سرو</span></figcaption></figure>
-    <figure><img src="img/z24-terraces.jpg" alt="Terraces with cypress trees" width="1280" height="1600" loading="lazy"><figcaption><span class="en">Terraces</span><span class="fa">تراس‌ها</span></figcaption></figure>
+  <div class="wrap pair">
+    <figure><img src="img/z24-path.jpg" alt="Garden path to the ZAAD 24 entrance" width="1280" height="1600" loading="lazy"></figure>
+    <figure><img src="img/z24-detail.jpg" alt="Brick volumes and planted terraces" width="1280" height="1600" loading="lazy"></figure>
+    <figure><img src="img/z24-terraces.jpg" alt="Terraces with cypress trees" width="1280" height="1600" loading="lazy"></figure>
+    <figure><img src="img/z24-night.jpg" alt="ZAAD 24 at dusk with lit windows" width="1280" height="1600" loading="lazy"></figure>
   </div>
   <div class="film bleed">
     <video controls muted playsinline preload="metadata" poster="img/z24-film-poster.jpg"><source src="img/z24-film.mp4" type="video/mp4"></video>
@@ -258,14 +235,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </div>
     </div>
   </div>
-</section>
-
-<section class="borders">
-  <img src="img/z24-night.jpg" alt="ZAAD 24 at dusk with lit windows" width="1280" height="1600" loading="lazy">
-  <div class="in pad"><div class="wrap">
-    <h2><span class="en">Born in Tehran.<br>Building across borders.</span><span class="fa">زاده‌ی تهران.<br>سازنده فراتر از مرزها.</span></h2>
-    <p><span class="en">Our roots are in Tehran, where we learned to build. Our work now reaches beyond it, carrying the same care to new cities and new ground.</span><span class="fa">ریشه‌ی ما در تهران است؛ جایی که ساختن را آموختیم. حالا کارمان فراتر از آن می‌رود و همان دقت را به شهرها و زمین‌های تازه می‌برد.</span></p>
-  </div></div>
 </section>
 
 <section class="contact sec pad" id="contact">
@@ -299,22 +268,22 @@ const services=[
   {en:["Consulting","Clear advice at any stage, from a plot of land to a finished home."],fa:["مشاوره","مشاوره‌ی روشن در هر مرحله، از قطعه‌زمین تا خانه‌ی تمام‌شده."]}
 ];
 const shots=[
- ["lobby","Lobby","لابی","Double-height lobby with oak mezzanine and concrete walls"],
- ["lobby-mezzanine","Lobby, mezzanine","لابی، نیم‌طبقه","Oak-clad mezzanine above the lobby"],
- ["stair","Stair and garden","پله و باغچه","Folded oak stair over an indoor garden"],
- ["screen-light","Light through the screen","نور از پشت پنل مشبک","Circular perforated screen casting light on the floor"],
- ["living","Living","نشیمن","Living room with city and mountain views"],
- ["dining","Dining","ناهارخوری","Long dining table beside the living area"],
- ["living-lanterns","Living, lanterns","نشیمن، فانوس‌ها","Living room under paper lantern lights"],
- ["bedroom","Bedroom","اتاق خواب","Bedroom with oak wall and perforated panel"],
- ["wardrobe","Wardrobe","کمد لباس","Walk-in wardrobe in glass and dark oak"],
- ["wine-bar","Wine bar","بار","Oak wine bar with lit shelves"],
- ["lounge","Lounge","لانژ","Warm oak lounge with low sofas"],
- ["gym","Gym","باشگاه","Gym beside a glass wall and greenery"]];
+ ["lobby","Double-height lobby with oak mezzanine and concrete walls"],
+ ["lobby-mezzanine","Oak-clad mezzanine above the lobby"],
+ ["stair","Folded oak stair over an indoor garden"],
+ ["screen-light","Circular perforated screen casting light on the floor"],
+ ["living","Living room with city and mountain views"],
+ ["dining","Long dining table beside the living area"],
+ ["living-lanterns","Living room under paper lantern lights"],
+ ["bedroom","Bedroom with oak wall and perforated panel"],
+ ["wardrobe","Walk-in wardrobe in glass and dark oak"],
+ ["wine-bar","Oak wine bar with lit shelves"],
+ ["lounge","Warm oak lounge with low sofas"],
+ ["gym","Gym beside a glass wall and greenery"]];
 const L=(en,fa)=>`<span class="en">${en}</span><span class="fa">${fa}</span>`;
 document.getElementById('slist').innerHTML=services.map(s=>`<li><h3>${L(s.en[0],s.fa[0])}</h3><p>${L(s.en[1],s.fa[1])}</p></li>`).join('');
 const strip=document.getElementById('strip');
-strip.innerHTML=shots.map(([f,en,fa,alt])=>`<figure><img src="img/ara-${f}.jpg" alt="${alt}" loading="lazy"><figcaption>${L(en,fa)}</figcaption></figure>`).join('');
+strip.innerHTML=shots.map(([f,alt])=>`<figure><img src="img/ara-${f}.jpg" alt="${alt}" loading="lazy"></figure>`).join('');
 const root=document.documentElement;
 const go=d=>{const w=strip.querySelector('figure').offsetWidth+16;strip.scrollBy({left:(root.dir==='rtl'?-d:d)*w,behavior:'smooth'})};
 document.getElementById('prev').addEventListener('click',()=>go(-1));
