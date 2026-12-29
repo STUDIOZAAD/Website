@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZAAD Studio</title>
-<meta name="description" content="ZAAD is a design and development studio. From raw land to the last detail.">
+<title>Studio ZAAD</title>
+<meta name="description" content="Studio ZAAD is an architecture, design and development studio. From earth to dwelling, in dialogue with the city.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@300;400;500&family=Vazirmatn:wght@300;400;500&display=swap" rel="stylesheet">
@@ -22,7 +22,8 @@ html[lang=en] .fa,html[lang=fa] .en{display:none}
 a{color:inherit}
 img,video{max-width:100%;display:block}
 figure{margin:0}
-h1,h2,h3{font-weight:400;line-height:1.1;margin:0}
+.first{text-wrap:balance}
+h1,h2,h3{text-wrap:balance;font-weight:400;line-height:1.1;margin:0}
 .serif{font-family:"Bodoni Moda","Didot",Georgia,serif;font-weight:400}
 .pad{padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
@@ -46,14 +47,9 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,20,18,.55),rgba(20,20,18,0) 45%,rgba(20,20,18,.25))}
 .hero .cap{position:absolute;inset:auto 0 0;z-index:1;padding-bottom:clamp(28px,5vw,56px)}
 .hero .cap .wrap{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
-.hero h1{font-size:clamp(34px,5vw,64px);max-width:12em}
+.hero h1{font-size:clamp(32px,5vw,64px);line-height:1.3}
 .hero .cap p{margin:0;font-size:15px}
 
-.statement .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(24px,6vw,96px)}
-.statement p.big{font-size:clamp(22px,2.6vw,32px);line-height:1.5;margin:0;max-width:26em}
-.zaad{font-size:15px;color:var(--soft)}
-.zaad .serif{display:block;font-family:Vazirmatn,sans-serif;font-size:44px;color:var(--ink);line-height:1;margin-bottom:12px}
-@media(max-width:760px){.statement .wrap{grid-template-columns:minmax(0,1fr)}}
 
 .work{border-top:1px solid var(--line)}
 .wlist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
@@ -99,30 +95,21 @@ html[dir=rtl] .arrows span{display:inline-block;transform:scaleX(-1)}
 .film{margin-top:clamp(48px,7vw,104px);background:#000}
 .film video{width:100%;max-width:1100px;margin-inline:auto}
 
-.services{background:var(--gray)}
-.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,6vw,96px);margin-bottom:clamp(36px,5vw,64px)}
-.shead h2{font-size:clamp(34px,4.4vw,52px)}
-.shead p{margin:0;font-size:clamp(19px,2vw,24px);line-height:1.5;max-width:26em}
-.svc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));column-gap:clamp(24px,4vw,56px);border-top:1px solid var(--line)}
-.svc li{padding:24px 0 28px;border-bottom:1px solid var(--line)}
-.svc h3{font-size:21px;font-weight:500}
-.svc p{margin:6px 0 0;color:var(--soft);font-size:16px}
-@media(max-width:760px){.shead{grid-template-columns:minmax(0,1fr)}}
 
+.studio{border-top:1px solid var(--line)}
 .studio .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,6vw,96px)}
-.studio h2{font-size:clamp(34px,4.4vw,52px)}
-.studio .body p{margin:0 0 1.2em;max-width:36em}
-.quote{margin-top:clamp(36px,5vw,64px);padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
-.quote .serif{font-size:clamp(36px,5vw,64px);line-height:1.05}
-.quote div+div{margin-top:12px;color:var(--soft);font-size:15px}
+.studio .roots{margin-top:clamp(72px,11vw,160px)}
+.studio h2{font-size:clamp(28px,3.4vw,40px)}
+.since{color:var(--soft);font-size:15px;margin:10px 0 0}
+.studio .body p{margin:0 0 1.2em;max-width:34em}
+.studio .body .first{font-size:clamp(24px,3vw,38px);line-height:1.45;margin-bottom:1em;max-width:20em}
 @media(max-width:760px){.studio .wrap{grid-template-columns:minmax(0,1fr)}}
 
 
 .contact{background:var(--night);color:#efeee9}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
-.contact h2{font-size:clamp(36px,5vw,64px)}
+.contact h2{font-size:clamp(30px,4vw,52px);line-height:1.3;max-width:12em}
 .mail{font-family:"Bodoni Moda",Georgia,serif;font-size:clamp(24px,3.2vw,40px);text-decoration:none;border-bottom:1px solid #8a8981;direction:ltr;display:inline-block;padding-bottom:6px}
-.contact p{color:#bdbcb4;margin:14px 0 0}
 .links{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:28px}
 .links a{text-decoration:none;display:flex;flex-direction:column;padding-block:6px;font-size:15px;direction:ltr}
 .links .h{color:#bdbcb4;font-size:14px}
@@ -139,9 +126,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <a class="logo" href="#top" aria-label="ZAAD"><i></i><span>ZAAD</span><i></i></a>
     <nav>
       <a href="#work"><span class="en">Work</span><span class="fa">پروژه‌ها</span></a>
-      <a href="#services"><span class="en">Services</span><span class="fa">خدمات</span></a>
       <a href="#studio"><span class="en">Studio</span><span class="fa">استودیو</span></a>
-      <a href="#contact"><span class="en">Contact</span><span class="fa">تماس</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="fa">ارتباط</span></a>
       <button id="lang" type="button" aria-label="Change language"><span class="en">فارسی</span><span class="fa">English</span></button>
     </nav>
   </div>
@@ -151,16 +137,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="hero">
   <img src="img/ara-roof-pool.jpg" alt="Rooftop pool of Ara House under a slatted pergola at dusk" width="1800" height="1368">
   <div class="cap pad"><div class="wrap">
-    <h1><span class="en">From raw land to the last detail.</span><span class="fa">از زمین خام تا آخرین جزئیات.</span></h1>
+    <h1><span class="en">From Earth to Dwelling.<br>In dialogue with the city.</span><span class="fa">از خاک تا سکونت؛<br>در گفت‌وگو با شهر.</span></h1>
     <p><span class="en">Ara House, Velenjak</span><span class="fa">آرا هاوس، ولنجک</span></p>
   </div></div>
-</section>
-
-<section class="statement sec pad">
-  <div class="wrap">
-    <div class="zaad"><span class="serif">زاد</span><span class="en">Zaad, Persian for birth: to bring something into being.</span><span class="fa">زاد یعنی زایش؛ به دنیا آوردن چیزی که پیش‌تر نبود.</span></div>
-    <p class="big"><span class="en">ZAAD is a design and development studio. We find the land, design the building, build it, and furnish it from our own workshop. One studio, one hand, from the first line to the last.</span><span class="fa">زاد یک استودیوی طراحی و توسعه است. زمین را پیدا می‌کنیم، طراحی می‌کنیم، می‌سازیم و با کارگاه خودمان تا آخرین قطعه‌ی مبلمان کاملش می‌کنیم. یک استودیو، یک دست، از اولین خط تا آخرین جزء.</span></p>
-  </div>
 </section>
 
 <section class="work sec pad" id="work">
@@ -168,9 +147,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="label"><span class="en">Selected work</span><span class="fa">پروژه‌های منتخب</span></p>
     <div class="wlist">
       <a class="witem" href="#ara"><img src="img/ara-facade.jpg" alt="Ara House facade at dusk" width="1440" height="1800" loading="lazy">
-        <div class="wmeta"><b>Ara House</b><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><span><span class="en">Residential</span><span class="fa">مسکونی</span></span><span><span class="en">In progress</span><span class="fa">در حال ساخت</span></span></div></a>
+        <div class="wmeta"><b>Ara House</b><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><span><span class="en">In progress</span><span class="fa">در حال ساخت</span></span></div></a>
       <a class="witem" href="#z24"><img src="img/z24-street.jpg" alt="ZAAD 24, stacked brick volumes" width="1280" height="1600" loading="lazy">
-        <div class="wmeta"><b>ZAAD 24</b><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><span><span class="en">Residential</span><span class="fa">مسکونی</span></span><span><span class="en">In progress</span><span class="fa">در حال ساخت</span></span></div></a>
+        <div class="wmeta"><b>ZAAD 24</b><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><span><span class="en">In progress</span><span class="fa">در حال ساخت</span></span></div></a>
       <a class="witem" href="#elahieh"><img src="img/elahieh-facade.jpg" alt="Elahieh 21, white stone tower seen from its base" width="1200" height="1412" loading="lazy">
         <div class="wmeta"><b><span class="en">Elahieh 21</span><span class="fa">الهیه ۲۱</span></b><span><span class="en">Elahieh, Tehran</span><span class="fa">الهیه، تهران</span></span></div></a>
       <a class="witem" href="#apadana"><img src="img/apadana-facade.jpg" alt="Apadana, corner view of the finished building" width="1206" height="1322" loading="lazy">
@@ -260,38 +239,32 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="services sec pad" id="services">
-  <div class="wrap">
-    <div class="shead">
-      <h2><span class="en">What we do</span><span class="fa">کار ما</span></h2>
-      <p><span class="en">Seven crafts under one roof. You speak to one studio, and the whole building answers.</span><span class="fa">هفت هنر زیر یک سقف. شما با یک استودیو حرف می‌زنید و همه‌ی ساختمان پاسخ می‌دهد.</span></p>
-    </div>
-    <ul class="svc" id="slist"></ul>
-  </div>
-</section>
-
 <section class="studio sec pad" id="studio">
   <div class="wrap">
-    <h2><span class="en">The studio</span><span class="fa">استودیو</span></h2>
+    <div>
+      <h2><span class="en">Studio</span><span class="fa">استودیو</span></h2>
+      <p class="since"><span class="en">Since 2013</span><span class="fa">از ۱۳۹۲</span></p>
+    </div>
     <div class="body">
-      <p class="en">We believe a building should be made the way a fine object is made: by people who care about every joint, every edge, every material. That is why we do not pass the work from one company to the next. Land, permits, architecture, structure, construction, interiors and furniture are all done by us, under one name.</p>
-      <p class="en">ZAAD is not the name of one person. It is the work of many hands that share one standard. We would rather you remember the building than remember us.</p>
-      <p class="fa">ما باور داریم ساختمان را باید همان‌طور ساخت که یک شیء ارزشمند ساخته می‌شود: به دست کسانی که به هر اتصال، هر لبه و هر متریال اهمیت می‌دهند. برای همین کار را از شرکتی به شرکت دیگر دست‌به‌دست نمی‌کنیم. زمین، جواز، معماری، سازه، اجرا، طراحی داخلی و مبلمان، همه با خود ماست و زیر یک نام.</p>
-      <p class="fa">زاد اسم یک نفر نیست. کار دست‌های بسیاری است که یک معیار مشترک دارند. ترجیح می‌دهیم ساختمان در یادتان بماند، نه ما.</p>
-      <div class="quote">
-        <div class="serif">Details interest us.</div>
-        <div><span class="en">Our standard, since the first project.</span><span class="fa">جزئیات برای ما مهم‌اند؛ معیار ما از اولین پروژه.</span></div>
-      </div>
+      <p class="first"><span class="en">ZAAD is a studio for architecture, design and development.</span><span class="fa">زاد، استودیوی معماری، طراحی و توسعه است.</span></p>
+      <p><span class="en">From understanding the land to the last detail of the build, we see architecture, engineering, interior design and furniture making as one continuous line of thought.</span><span class="fa">از شناخت زمین تا آخرین جزئیات ساخت، معماری، مهندسی، طراحی داخلی و ساخت مبلمان را در امتداد یک اندیشه واحد می‌بینیم.</span></p>
+      <p><span class="en">We believe in honest materials, precise making and beauty without pretence. For us, simplicity is what remains when thought has been refined.</span><span class="fa">به اصالت ماده، دقت در ساخت و زیبایی بی‌ادعا باور داریم. برای ما، سادگی حاصل پالایش اندیشه است.</span></p>
+    </div>
+  </div>
+  <div class="wrap roots" id="roots">
+    <h2><span class="en">Roots</span><span class="fa">ریشه‌ها</span></h2>
+    <div class="body">
+      <p class="first"><span class="en">Rooted in Iran, looking to the world.</span><span class="fa">ریشه در ایران، نگاه به جهان.</span></p>
+      <p><span class="en">For us, the heritage of Iranian architecture is not a pattern for repeating the past, but a ground for thinking about the future.</span><span class="fa">میراث معماری ایران برای ما نه الگویی برای تکرار گذشته، بلکه بستری برای اندیشیدن به آینده است.</span></p>
     </div>
   </div>
 </section>
 
 <section class="contact sec pad" id="contact">
   <div class="wrap">
-    <h2><span class="en">Have land?<br>Have an idea?</span><span class="fa">زمین دارید؟<br>ایده دارید؟</span></h2>
+    <h2><span class="en">Every work begins with a conversation.</span><span class="fa">هر اثر با یک گفت‌وگو آغاز می‌شود.</span></h2>
     <div>
       <a class="mail" href="mailto:info@studiozaad.com">info@studiozaad.com</a>
-      <p><span class="en">Write to us. Every project begins with a conversation.</span><span class="fa">برای ما بنویسید. هر پروژه با یک گفت‌وگو شروع می‌شود.</span></p>
       <div class="links"><a href="https://www.instagram.com/zaad_development_group" rel="noopener">Instagram<span class="h">@zaad_development_group</span></a></div>
     </div>
   </div>
@@ -300,22 +273,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <footer class="pad">
   <div class="wrap">
-    <span>© 2026 ZAAD Studio</span>
-    <span><span class="en">Design · Development · Construction</span><span class="fa">طراحی · توسعه · ساخت</span></span>
+    <span>© 2026 STUDIO ZAAD</span>
+    <span><span class="en">Architecture · Design · Development</span><span class="fa">معماری · طراحی · توسعه</span></span>
   </div>
 </footer>
 
 <script>
 {
-const services=[
-  {en:["Development & construction","We find the land, partner with its owner, clear the site and build."],fa:["توسعه و ساخت","زمین را پیدا می‌کنیم، با مالک شریک می‌شویم، تخریب می‌کنیم و می‌سازیم."]},
-  {en:["Permits","Every licence and every step with the municipality, handled for you."],fa:["جواز و شهرداری","همه‌ی مراحل پروانه و کارهای اداری، به دست ما."]},
-  {en:["Architecture & structure","Architectural design, structural design and engineering."],fa:["معماری و سازه","طراحی معماری، طراحی سازه و محاسبات."]},
-  {en:["Interior design","For our own buildings, and for clients who want something rare."],fa:["طراحی داخلی","برای ساختمان‌های خودمان و برای مشتریانی که چیزی خاص می‌خواهند."]},
-  {en:["Renovation","Giving existing spaces a second life."],fa:["بازسازی","زندگی دوباره برای فضاهای موجود."]},
-  {en:["Custom furniture","Kitchens, wardrobes and pieces, designed and made in our own workshop."],fa:["مبلمان سفارشی","کابینت، کمد و مبلمان خاص، طراحی و ساخت در کارگاه خودمان."]},
-  {en:["Consulting","Clear advice at any stage, from a plot of land to a finished home."],fa:["مشاوره","مشاوره‌ی روشن در هر مرحله، از قطعه‌زمین تا خانه‌ی تمام‌شده."]}
-];
 const shots=[
  ["lobby","Double-height lobby with oak mezzanine and concrete walls"],
  ["lobby-mezzanine","Oak-clad mezzanine above the lobby"],
@@ -329,8 +293,6 @@ const shots=[
  ["wine-bar","Oak wine bar with lit shelves"],
  ["lounge","Warm oak lounge with low sofas"],
  ["gym","Gym beside a glass wall and greenery"]];
-const L=(en,fa)=>`<span class="en">${en}</span><span class="fa">${fa}</span>`;
-document.getElementById('slist').innerHTML=services.map(s=>`<li><h3>${L(s.en[0],s.fa[0])}</h3><p>${L(s.en[1],s.fa[1])}</p></li>`).join('');
 const strip=document.getElementById('strip');
 strip.innerHTML=shots.map(([f,alt])=>`<figure><img src="img/ara-${f}.jpg" alt="${alt}" loading="lazy"></figure>`).join('');
 const root=document.documentElement;
