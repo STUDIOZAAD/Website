@@ -56,14 +56,14 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 @media(max-width:760px){.statement .wrap{grid-template-columns:minmax(0,1fr)}}
 
 .work{border-top:1px solid var(--line)}
-.wlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.wlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
 .witem{text-decoration:none;display:block}
 .witem img{aspect-ratio:4/5;width:100%;height:auto;object-fit:cover;transition:opacity .3s}
 .witem:hover img{opacity:.88}
-.wmeta{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:12px;padding-block:14px;border-bottom:1px solid var(--line);font-size:15px}
+.wmeta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px;padding-block:14px;border-bottom:1px solid var(--line);font-size:15px}
 .wmeta b{font-weight:500}
 .wmeta>span{color:var(--soft)}
-@media(max-width:760px){.wlist{grid-template-columns:minmax(0,1fr)}.wmeta{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:760px){.wlist{grid-template-columns:minmax(0,1fr)}}
 
 .story{border-top:1px solid var(--line)}
 .place{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px;margin-bottom:clamp(32px,5vw,64px)}
@@ -79,6 +79,10 @@ html[lang=fa] .by{font-family:Vazirmatn,sans-serif;font-style:normal;font-size:1
 .bleed>img{width:100%;height:clamp(320px,64vw,860px);object-fit:cover}
 .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,2vw,24px);align-items:start}
 .pair img{width:100%;height:auto}
+.even img{aspect-ratio:4/5;object-fit:cover}
+.pair+.pair,.pair+.build{margin-top:clamp(12px,2vw,24px)}
+.build{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,24px)}
+.build img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;filter:grayscale(1)}
 
 .inside{background:var(--gray);padding-block:clamp(48px,7vw,96px);margin-top:clamp(48px,7vw,104px)}
 .ihead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
@@ -165,6 +169,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div class="wmeta"><b>Ara House</b><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><span><span class="en">Residential</span><span class="fa">مسکونی</span></span><span><span class="en">In progress</span><span class="fa">در حال ساخت</span></span></div></a>
       <a class="witem" href="#z24"><img src="img/z24-street.jpg" alt="ZAAD 24, stacked brick volumes" width="1280" height="1600" loading="lazy">
         <div class="wmeta"><b>ZAAD 24</b><span><span class="en">Velenjak, Tehran</span><span class="fa">ولنجک، تهران</span></span><span><span class="en">Residential</span><span class="fa">مسکونی</span></span><span><span class="en">In progress</span><span class="fa">در حال ساخت</span></span></div></a>
+      <a class="witem" href="#apadana"><img src="img/apadana-facade.jpg" alt="Apadana, corner view of the finished building" width="1206" height="1322" loading="lazy">
+        <div class="wmeta"><b>Apadana</b><span><span class="en">Completed</span><span class="fa">ساخته‌شده</span></span></div></a>
     </div>
   </div>
 </section>
@@ -208,6 +214,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
   <div class="film bleed">
     <video controls muted playsinline preload="metadata" poster="img/z24-film-poster.jpg"><source src="img/z24-film.mp4" type="video/mp4"></video>
+  </div>
+</section>
+
+<section class="story sec pad" id="apadana">
+  <div class="wrap place">
+    <div>
+      <h2>Apadana</h2>
+    </div>
+    <div class="facts"><b><span class="en">Completed</span><span class="fa">ساخته‌شده</span></b></div>
+  </div>
+  <div class="wrap pair even">
+    <figure><img src="img/apadana-facade.jpg" alt="Apadana, corner view with the curved metal screen" width="1206" height="1322" loading="lazy"></figure>
+    <figure><img src="img/apadana-side.jpg" alt="Apadana, side facade with angled balconies" width="1206" height="1364" loading="lazy"></figure>
+  </div>
+  <div class="wrap pair even">
+    <figure><img src="img/apadana-screen.jpg" alt="Metal screen meeting the white facade" width="974" height="1484" loading="lazy"></figure>
+    <figure><img style="object-position:28%" src="img/apadana-sign.jpg" alt="Apadana nameplate on split stone" width="1206" height="1070" loading="lazy"></figure>
+  </div>
+  <div class="wrap build">
+    <figure><img src="img/apadana-build-frame.jpg" alt="Apadana under construction, steel frame" width="1006" height="1178" loading="lazy"></figure>
+    <figure><img src="img/apadana-build-scaffold.jpg" alt="Apadana under construction, scaffolding" width="1206" height="1072" loading="lazy"></figure>
+    <figure><img src="img/apadana-build-wrap.jpg" alt="Apadana under construction, wrapped facade at dusk" width="1206" height="1056" loading="lazy"></figure>
   </div>
 </section>
 
